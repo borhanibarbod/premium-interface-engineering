@@ -14,10 +14,13 @@ The workflow evaluates alternatives before implementation, preserves the existin
 
 ## Getting started
 
-Clone the repository:
+Clone the repository and enter its root:
 ```bash
 git clone https://github.com/borhanibarbod/premium-interface-engineering.git
+cd premium-interface-engineering
 ```
+
+For a reproducible, versioned installation, use the [v1.0.0 release](https://github.com/borhanibarbod/premium-interface-engineering/releases/tag/v1.0.0) and extract the source archive.
 
 Install the repository as a skill in a compatible agent environment (the skill root is the directory containing `SKILL.md`). For an agent without skill installation support, provide `SKILL.md` and its referenced files as project context. The `agents/openai.yaml` configuration is optional host metadata; supported installation paths and capabilities depend on the host.
 
@@ -43,7 +46,7 @@ python scripts/scan_motion.py /path/to/frontend
 python -m unittest discover -s tests -v
 ```
 
-The example decision is illustrative, not a measured benchmark. The ranking tool compares supplied scores and gates; it cannot determine whether evidence is true. The motion scanner is heuristic and does not replace runtime accessibility or performance testing.
+The example decision is illustrative, not a measured benchmark. In the example, the native controls have a complete score of 100; the alternative is provisional because its compatibility gate and performance rating are unknown. Its score interval is 60–100, so the tool reports unresolved uncertainty rather than declaring strict dominance. The ranking tool compares supplied scores and gates; it cannot determine whether evidence is true. The motion scanner is heuristic and does not replace runtime accessibility or performance testing.
 
 ## Repository guide
 
