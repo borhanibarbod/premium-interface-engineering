@@ -1,0 +1,14 @@
+interface:
+  display_name: Premium Interface Engineering
+  short_description: Evidence-led UI design, precise motion and strict audit
+  default_prompt: Use $premium-interface-engineering to compare design directions,
+    choose with evidence, implement and strictly audit the interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

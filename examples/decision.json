@@ -1,0 +1,8 @@
+{
+  "weights": {"task": 60, "performance": 40},
+  "required_gates": ["compatibility", "accessibility"],
+  "candidates": [
+    {"name": "Existing native controls", "gates": {"compatibility": "pass", "accessibility": "pass"}, "scores": {"task": 2, "performance": 2}},
+    {"name": "Illustrative new concept", "gates": {"compatibility": "unknown", "accessibility": "pass"}, "scores": {"task": 2, "performance": null}}
+  ]
+}

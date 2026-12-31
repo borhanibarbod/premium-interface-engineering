@@ -1,0 +1,26 @@
+/* Optional original starting tokens; namespace or merge with existing tokens. */
+:root {
+  --motion-instant: 80ms;
+  --motion-quick: 140ms;
+  --motion-control: 200ms;
+  --motion-layout: 280ms;
+  --motion-enter: 260ms;
+  --motion-exit: 150ms;
+  --motion-emphasis: 440ms;
+  --ease-responsive: cubic-bezier(.2,.8,.2,1);
+  --ease-enter: cubic-bezier(.16,1,.3,1);
+  --ease-exit: cubic-bezier(.4,0,1,1);
+  --ease-layout: cubic-bezier(.4,0,.2,1);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-instant: 0ms;
+    --motion-quick: 0ms;
+    --motion-control: 0ms;
+    --motion-layout: 0ms;
+    --motion-enter: 0ms;
+    --motion-exit: 0ms;
+    --motion-emphasis: 0ms;
+  }
+  [data-motion-ambient] { animation: none !important; }
+}
